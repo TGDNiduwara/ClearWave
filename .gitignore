@@ -1,0 +1,30 @@
+# --- Python Basics ---
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+
+# --- Project Specific (CRITICAL) ---
+# 1. Don't upload the 300MB dataset
+data/
+
+# 2. Don't upload the trained AI brain (usually too large for GitHub)
+models/
+
+# 3. Don't upload generated outputs
+output/
+
+# 4. Don't upload temp files from the Streamlit app
+temp/
+
+# --- Tools & IDEs ---
+.idea/
+.vscode/
+.DS_Store
